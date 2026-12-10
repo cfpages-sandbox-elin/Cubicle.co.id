@@ -1,0 +1,4 @@
+url,rel,score,verdict,failing
+/,index.html,70,NOT-INDEXABLE,canonical;sitemap;indegree;title
+/wp-content/uploads/wp-file-manager-pro/fm_backup/,wp-content/uploads/wp-file-manager-pro/fm_backup/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/wp-content/uploads/wpforms/cache/,wp-content/uploads/wpforms/cache/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data

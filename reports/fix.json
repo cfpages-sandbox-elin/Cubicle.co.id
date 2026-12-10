@@ -1,0 +1,47 @@
+{
+  "site": "https://cubicle.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "title"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wp-file-manager-pro/fm_backup/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wpforms/cache/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
